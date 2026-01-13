@@ -1,0 +1,3 @@
+financeiro.db
+*.db
+__pycache__/
